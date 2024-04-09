@@ -58,6 +58,7 @@ Bei einer Business Story müssen zwingend folgende Angaben gemacht werden (im St
 | Use Case  | Zuteilung zu einem Use Case  |
 | Estimate oder Size  | Abtrennung, in welchem Release eine Anforderung angegangen wird  |
 | PI  | Planerische Einteilung, wann die Anforderung umgesetzt werden soll  |
+
 <br><br>
 
 Im ersten Schritt werden der Titel, die Beschreibung, das Projekt und der Release angegeben und mit "Submit new issue" erstellt:
