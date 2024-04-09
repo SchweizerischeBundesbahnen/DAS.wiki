@@ -1,1 +1,1 @@
-asdf
+[UC 010 Basis Streckentabelle ansehen](https://github.com/SchweizerischeBundesbahnen/DAS/blob/main/docs/usecases/UC%20010%20Basis%20Streckentabelle%20ansehen.pdf)
