@@ -15,10 +15,10 @@ Bis auf den Status "Rejected", welcher jederzeit gesetzt werden kann, handelt es
 | Rejected  | Story wird nicht weiter verfolgt  | -  |
 
 Der Status kann auf zwei Arten geändert werden. Direkt in der Story:
-TODO Bild
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/8f9ccf5f-4529-462a-983b-a27c1f005b36)
 
 Oder über das Verschieben in der [Status Übersicht](https://github.com/orgs/SchweizerischeBundesbahnen/projects/10/views/2):
-TODO Bild
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/be6ebb10-e7e1-48d8-abab-b87e6f99fd8f)
 
 ## Story erstellen
 Eine Story kann überall erstellt werden, wo Stories aufgelistet sind, indem am Ende einer Liste auf + geklickt wird. Zum Beispiel hier:
