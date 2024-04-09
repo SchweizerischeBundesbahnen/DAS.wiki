@@ -14,7 +14,19 @@ Bis auf den Status "Rejected", welcher jederzeit gesetzt werden kann, handelt es
 | Done  | Story wurde erfolgreich getestet  | -  |
 | Rejected  | Story wird nicht weiter verfolgt  | -  |
 
+Der Status kann auf zwei Arten geändert werden. Direkt in der Story:
+TODO Bild
+
+Oder über das Verschieben in der [Status Übersicht](https://github.com/orgs/SchweizerischeBundesbahnen/projects/10/views/2):
+TODO Bild
+
 ## Story zu Use Case erstellen
+Eine Story kann überall erstellt werden, wo Stories aufgelistet sind, indem am Ende einer Liste auf + geklickt wird. Zum Beispiel hier:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/d4b20ade-005c-4b07-8144-e664411ed03e)
+
+Alternativ kann in der [Hauptseite von Issues](https://github.com/SchweizerischeBundesbahnen/DAS/issues) oben rechts auf "New issue" geklickt werden:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/7bd0b47b-e459-40c1-b81b-b91749ec1753)
+
 
 ## Enabler Story erstellen
 
