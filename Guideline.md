@@ -13,6 +13,7 @@ Bis auf den Status "Rejected", welcher jederzeit gesetzt werden kann, handelt es
 | Testing Fach  | Story ist durch PO getestet und wird durch Fachgruppe oder ausgesuchte Testpersonen getestet  | Fachgruppe oder Testpersonen  |
 | Done  | Story wurde erfolgreich getestet  | -  |
 | Rejected  | Story wird nicht weiter verfolgt  | -  |
+
 <br><br>
 
 Der Status kann auf zwei Arten geändert werden. Direkt in der Story:
