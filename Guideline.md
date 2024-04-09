@@ -27,10 +27,20 @@ Eine Story kann überall erstellt werden, wo Stories aufgelistet sind, indem am 
 Alternativ kann in der [Hauptseite von Issues](https://github.com/SchweizerischeBundesbahnen/DAS/issues) oben rechts auf "New issue" geklickt werden:
 ![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/7bd0b47b-e459-40c1-b81b-b91749ec1753)
 
-## Story zu Use Case erstellen
+### Story zu Use Case erstellen
 Um eine Story zu erstellen, welche auf die direkt auf Erreichung eines Use Cases fokussiert, soll der Typ "Business Story" gewählt werden:
 ![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/e5f6cba7-0411-4251-aaa0-945e6c111114)
-  
+
+Bei einer Business Story müssen zwingend folgende Angaben gemacht werden (im Status Backlog so vollständig wie möglich, ab dem Review vollständig):
+
+Im ersten Schritt werden der Titel, die Beschreibung, das Projekt und der Release angegeben und mit "Submit new issue" erstellt:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/b08a6994-bc5d-4631-935f-28ce9517e6c2)
+
+Nach der Erstellung werden auf der rechten die Priorität und die Verlinkung zum Use Case eingefügt:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/e75bf780-7bb0-498d-8d64-9465def2446b)
+
+Die Informationen zur Schätzung sowie dem PI für die Umsetzung werden im weiteren Verlauf ausgefüllt.
+
 ### Enabler Story erstellen
 Um eine Story zu erstellen, welche nicht direkt zu einem Use Case gehört (z.B. Aufbau Architektur, Voranalysen, Umsetzung Nichtfunktionale Anforderungen), soll der Typ "Enabler Story" gewählt werden:
 ![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/e5f6cba7-0411-4251-aaa0-945e6c111114)
