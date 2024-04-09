@@ -33,7 +33,7 @@ Um eine Story zu erstellen, welche auf die direkt auf Erreichung eines Use Cases
 
 Bei einer Business Story müssen zwingend folgende Angaben gemacht werden (im Status Backlog so vollständig wie möglich, ab dem Review vollständig):
 
-Im ersten Schritt werden der Titel, die Beschreibung, das Projekt und der Release angegeben und mit "Submit new issue" erstellt:
+Im ersten Schritt werden der Titel, die Beschreibung (Ausgangslage, Weiterführende Links, Out of Scope, Akzeptanzkriterien, Testfälle, das Projekt und der Release angegeben und mit "Submit new issue" erstellt:
 ![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/b08a6994-bc5d-4631-935f-28ce9517e6c2)
 
 Nach der Erstellung werden auf der rechten die Priorität und die Verlinkung zum Use Case eingefügt:
@@ -45,9 +45,33 @@ Die Informationen zur Schätzung sowie dem PI für die Umsetzung werden im weite
 Um eine Story zu erstellen, welche nicht direkt zu einem Use Case gehört (z.B. Aufbau Architektur, Voranalysen, Umsetzung Nichtfunktionale Anforderungen), soll der Typ "Enabler Story" gewählt werden:
 ![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/e5f6cba7-0411-4251-aaa0-945e6c111114)
 
+Die Story Erstellung ist analog bei Business Stories, aber auf die Angaben zum Use Case und den Testfällen wird verzichtet. Zusätzlich muss jedoch das Label "enabler" gesetzt sein.
 
 ## Anforderung reviewen
+Beim Review soll die Korrektheit, Vollständigkeit und soweit möglich Machbarkeit geprüft werden.
+Stories, welche im Review der Fachgruppe sind, werden in [dieser Übersicht](https://github.com/orgs/SchweizerischeBundesbahnen/projects/10/views/5) aufgelistet: 
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/0970a63b-dcf6-47d0-a245-5393431793c5)
+
+Rückmeldungen im Review sollen über einen Kommentar erfasst werden:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/45ff80de-a975-438c-9028-742c0dcd98cc)
+
 
 ## Aufforderung für Input
+Teilweise gibt es Fragen oder Rückfragen zu einer Anforderung. Personen können in diesem Fall mit @ addressiert werden und erhalten entsprechend eine Email:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/f21d3341-f844-4334-82b9-032ff11bc96c)
+
+Die Antwort zu den Fragen kann auch innerhalb von Kommentaren oder in anderer Form gegeben werden.
 
 ## Profil vervollständigen
+Das Profil kann über den Kreis oben rechts geöffnet werden:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/f1b9a6e6-a416-4ecd-bd7b-059996874c41)
+
+Danach "Your profile" auswählen:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/0f5abb33-3484-4e52-8b36-fe4d6a437160)
+
+Und für die Bearbeitung des Namens "Edit profile" und für die Bearbeitung des Bilds das Profilbild anklicken:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/328e921e-5f71-4bdd-931e-5963acc542c7)
+
+Um eine bessere Übersichtlichkeit zu wahren, soll der Name eingetragen und bei Bedarf das Bild aktualisiert werden:
+![image](https://github.com/SchweizerischeBundesbahnen/DAS/assets/159418487/84cd0fbe-e4d2-484e-98be-c3fd06af6562)
+
