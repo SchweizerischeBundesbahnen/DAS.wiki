@@ -71,6 +71,7 @@ Nach der Erstellung werden auf der rechten die Priorität und der Use Case einge
 <br><br>
 
 Die Informationen zur Schätzung sowie dem PI für die Umsetzung werden im weiteren Verlauf ausgefüllt.
+<br>
 
 ### Enabler Story erstellen
 Um eine Story zu erstellen, welche nicht direkt zu einem Use Case gehört (z.B. Aufbau Architektur, Voranalysen, Umsetzung Nichtfunktionale Anforderungen), soll der Typ "Enabler Story" gewählt werden:
@@ -79,6 +80,7 @@ Um eine Story zu erstellen, welche nicht direkt zu einem Use Case gehört (z.B. 
 <br><br>
 
 Die Story Erstellung ist analog bei Business Stories, aber auf die Angaben zum Use Case und den Testfällen wird verzichtet. Zusätzlich muss jedoch das Label "enabler" gesetzt sein.
+<br>
 
 ## Anforderung reviewen
 Beim Review soll die Korrektheit, Vollständigkeit und soweit möglich Machbarkeit geprüft werden.
