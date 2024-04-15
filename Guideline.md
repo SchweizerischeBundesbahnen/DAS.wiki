@@ -5,7 +5,7 @@ Bis auf den Status "Rejected", welcher jederzeit gesetzt werden kann, handelt es
 | ------------- | ------------- | ------------- |
 | Backlog  | Story wurde noch nicht bearbeitet  | BA, PO, UX, Dev  |
 | Entwicklungsteam Review  | Story ist ausgearbeitet und im Review beim Team  | Entwicklungsteam  |
-| Projekt Review  | Story ist durch das Entwicklungsteam gerieviewed und im Review bei der Fachgruppe oder bei der technischen Projektgruppe  | Fachgruppe oder technische Projektgruppe  |
+| Projekt Review  | Story ist durch das Entwicklungsteam gereviewed und im Review bei der Fachgruppe oder bei der technischen Projektgruppe  | Fachgruppe oder technische Projektgruppe  |
 | Ready  | Story hat alle Reivews erfolgreich durchlaufen  | BA, PO, UX, Dev  |
 | In progress  | Story ist in Umsetzung  | BA, PO, UX, Dev  |
 | Dev review  | Story ist umgestzt und in Review bei einem Dev (nicht auf PO-, BA- oder UX-Stories anwendbar)  | Dev  |
