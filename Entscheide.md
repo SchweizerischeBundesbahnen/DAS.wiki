@@ -1,9 +1,0 @@
-| Gremium | Was | Entscheid | Status |
-| --- | --- | --- | --- |
-| Kernteam | Wie und durch wen wird die Bereitstellung der definierten, relevanten Fahrordnungsinformationen von 4h bis 24h vor Abfahrt abgedeckt? Die Umsetzung wird als sehr aufwändig eingeschätzt. | Stand 06.11.24: 24h soll umgesetzt werden, aber der Zeitpunkt ist noch nicht definiert | in Abklärung |
-| Devs und Architekt | Welchen Umfang soll die Offline-Funktion abdecken? Alles offline zu laden wird von den Devs als aufwändig eingestuft. | Stand 06.11.24: Offline umfasst 4h vor Abfahrt | erledigt |
-| Kernteam | Wie und in welchem Umfang soll die neue mod-Lösung (Änderungen in der Planung) umgesetzt werden? Die Umsetzung wird von den Devs generell als aufwändig eingestuft. |  | offen |
-| Scrum Master mit Martin Hoststettler vom Bahnhofsportal (Infra) | Können alle Inhalte vom Bahnhofsportal für alle EVU der Kooperation zugänglich gemacht werden? Dadurch könnte es als generelles Ziel für die Absprünge aus den Betriebspunkten verwendet werden und der Adminaufwand für die Pflege der Links entfällt. | Stand 28.10.24: Voraussichtlich wird es ein Berechtigungssystem geben, welche das Freischalten der geforderten Inhalte ermöglicht. Ein nächstes Update zum weiteren Vorgehen wird im Q1 2025 erwartet. | in Abklärung |
-| Kernteam | Sollen komplexe LaFa konsolidiert oder gleisgenau dargestellt werden? | Stand 26.11.24: Konsolidiert ist gewünscht. Es soll ein Vorschlag erarbeitet werden, der dann geprüft werden kann. | in Abklärung |
-| Kernteam | Lagerung der Last-/Bremszettel und Beförderungpapiere bei SBBP? | Stand 26.11.24: Die Frage wird im EVU Board Ende November 2024 geklärt. | in Abklärung |
-| Kernteam | Vorschriften vs. aktuelles RADN: Was ist ausschlaggebend für unsere Anforderungen? | Dies wird jeweils situativ durch das Kernteam entschieden, wenn Abweichungen erkannt werden. | erledigt |
