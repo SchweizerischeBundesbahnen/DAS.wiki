@@ -30,7 +30,7 @@ DAS kann grundsätzlich nur für authentifizierte Benutzer:innen benutzt werden:
   * Verwalten von EVUs
 
 ## Datenspeicherung 
-* Im DAS-Backend werden die Daten (u.a. einen Hinweis) 90 Tage nach deren Löschung vollständig entfernt.  
+* Im DAS-Backend werden die Daten (u.a. einen Hinweis) 90 Tage nach deren Gültigkeit vollständig entfernt.  
 * In den Monitoring Tools werden die Daten 30 Tage nach deren Anlegung vollständig entfernt. 
 
 # DAS-Client (Mobile App) 
