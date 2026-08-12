@@ -10,7 +10,7 @@ DAS kann grundsätzlich nur für authentifizierte Benutzer:innen benutzt werden:
 # DAS-Admin-Tool 
 ## Verwendung von Personendaten 
 * Die personenbezogenen Daten werden bei den unten aufgeführten Aktionen im DAS-Admin-Tool erhoben.  
-  * Erfassung, Bearbeitung und Löschung von Hinweisen
+  * Erfassung, Bearbeitung und Löschung von Hinweisen, Titel und Texte, Feiertage
   * Erfassung, Bearbeitung und Löschung von Absprüngen
   * Blockieren von Versionen
   * Aktivieren und Deaktivieren von Funktionen
