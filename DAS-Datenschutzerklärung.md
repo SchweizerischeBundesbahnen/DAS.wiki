@@ -16,7 +16,7 @@ DAS kann grundsätzlich nur für authentifizierte Benutzer:innen benutzt werden:
 > * Aktivieren und Deaktivieren von Funktionen
 > * Verwalten von EVUs
 * Die personenbezogenen Daten werden im DAS-Admin-Tool angezeigt und im DAS-Backend persistiert.   
-* Wir speichern die E-Mail-Adresse als personenbezogenen Daten im DAS-Backend.  
+* Wir speichern die E-Mail-Adresse als personenbezogene Daten im DAS-Backend.  
 
 ## Sicherstellung der Datenrichtigkeit 
 * Die personenbezogenen Daten werden im DAS-Admin-Tool nicht verändert. 
