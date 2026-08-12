@@ -23,11 +23,11 @@ DAS kann grundsätzlich nur für authentifizierte Benutzer:innen benutzt werden:
 
 ## Bearbeitungszwecke 
 * Die personenbezogenen Daten dienen der Nachvollziehbarkeit der letzten Bearbeitung der unten aufgeführten Aktionen im DAS-Admin-Tool durch eine:n Benutzer:in.  
-> * Erfassung, Bearbeitung und Löschung von Hinweisen
-> * Erfassung, Bearbeitung und Löschung von Absprüngen
-> * Blockieren von Versionen
-> * Aktivieren und Deaktivieren von Funktionen
-> * Verwalten von EVUs
+  * Erfassung, Bearbeitung und Löschung von Hinweisen
+  * Erfassung, Bearbeitung und Löschung von Absprüngen
+  * Blockieren von Versionen
+  * Aktivieren und Deaktivieren von Funktionen
+  * Verwalten von EVUs
 
 ## Datenspeicherung 
 * Im DAS-Backend werden die Daten (u.a. einen Hinweis) 90 Tage nach deren Löschung vollständig entfernt.  
