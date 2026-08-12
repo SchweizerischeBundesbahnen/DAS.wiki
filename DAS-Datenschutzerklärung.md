@@ -10,11 +10,11 @@ DAS kann grundsätzlich nur für authentifizierte Benutzer:innen benutzt werden:
 # DAS-Admin-Tool 
 ## Verwendung von Personendaten 
 * Die personenbezogenen Daten werden bei den unten aufgeführten Aktionen im DAS-Admin-Tool erhoben.  
-> * Erfassung, Bearbeitung und Löschung von Hinweisen
-> * Erfassung, Bearbeitung und Löschung von Absprüngen
-> * Blockieren von Versionen
-> * Aktivieren und Deaktivieren von Funktionen
-> * Verwalten von EVUs
+  * Erfassung, Bearbeitung und Löschung von Hinweisen
+  * Erfassung, Bearbeitung und Löschung von Absprüngen
+  * Blockieren von Versionen
+  * Aktivieren und Deaktivieren von Funktionen
+  * Verwalten von EVUs
 * Die personenbezogenen Daten werden im DAS-Admin-Tool angezeigt und im DAS-Backend persistiert.   
 * Wir speichern die E-Mail-Adresse als personenbezogene Daten im DAS-Backend.  
 
