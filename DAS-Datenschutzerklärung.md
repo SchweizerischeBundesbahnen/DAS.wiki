@@ -23,7 +23,7 @@ DAS kann grundsätzlich nur für authentifizierte Benutzer:innen benutzt werden:
 
 ## Bearbeitungszwecke 
 * Die personenbezogenen Daten dienen der Nachvollziehbarkeit der letzten Bearbeitung der unten aufgeführten Aktionen im DAS-Admin-Tool durch eine:n Benutzer:in.  
-  * Erfassung, Bearbeitung und Löschung von Hinweisen
+  * Erfassung, Bearbeitung und Löschung von Hinweisen, Titel und Texte, Feiertage
   * Erfassung, Bearbeitung und Löschung von Absprüngen
   * Blockieren von Versionen
   * Aktivieren und Deaktivieren von Funktionen
