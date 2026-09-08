@@ -1,11 +1,10 @@
-# Déclaration de protection des données DAS V 1.0
 La présente déclaration de protection des données s’applique au traitement des données à caractère personnel par le Driver Advisory System (DAS) dans le champ d’application de la loi fédérale suisse sur la protection des données.
 Elle s’adresse aux utilisateurs et utilisatrices de l’outil d’administration DAS et de l’appli mobile DAS, et se réfère aux versions actuelles de l’outil d’administration DAS, du back-end DAS et du client DAS (appli mobile) en production.  
 ## Authentification des utilisateurs et utilisatrices (SSO et IAM) 
 Seuls les utilisateurs et utilisatrices authentifiés peuvent en principe accéder au DAS: 
 •	L’authentification dans le client DAS et dans l’outil d’administration DAS se fait au moyen de la méthode Single Sign-On (SSO).  
 •	Les données à caractère personnel et les rôles correspondants proviennent du système IAM (Microsoft Entra ID) de l’entreprise. 
-Outil d’administration DAS
+## Outil d’administration DAS
 Utilisation des données personnelles
 •	Les données à caractère personnel sont collectées lors de la saisie, du traitement et de la suppression de notes et/ou de liens de saut dans l’outil d’administration DAS. 
 •	Les données à caractère personnel sont affichées dans l’outil d’administration DAS et stockées dans le back-end DAS.  
