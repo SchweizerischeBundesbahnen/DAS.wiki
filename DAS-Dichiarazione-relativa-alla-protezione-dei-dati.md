@@ -30,5 +30,11 @@ Solo gli utenti autenticati possono utilizzare il sistema DAS.
 * I dati personali sono utilizzati nei tool di monitoraggio per assicurare l’esercizio con monitoraggio/logging e per tracciare problemi e bug
 ### Conservazione dei dati
 * I dati (tra cui le impostazioni personali) vengono interamente rimossi subito dopo la loro cancellazione.
-
-
+### Piano di accesso ai dati personali 
+* I dati personali vengono gestiti solo nel back-end DAS (incl. la relativa applicazione). 
+* L’accesso al back-end DAS avviene con la trasmissione del token SSO valido dal login utente. 
+### Accesso al dispositivo mobile 
+* Il client DAS (app Mobile) utilizza la lingua di sistema impostata nel dispositivo mobile. 
+* L’utente decide se autorizzare o meno l’accesso alla posizione del dispositivo mobile. Se l’accesso non è accordato, l’utente non può utilizzare la funzione «Funzione di avvertimento segnale chiuso».
+## Questioni inerenti alla protezione dei dati
+Per domande sulla protezione dei dati, gli utenti possono scrivere a das@sbb.ch.
